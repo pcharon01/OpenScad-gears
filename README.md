@@ -23,6 +23,8 @@ linear_extrude(5)
 
 ![Example of gear with dp = 15 and z = 15 (m = 1)](images/spur_gear.png)
 
+More information available in [src/spur_gear.scad](src/spur_gear.scad)
+
 ## Bevel gear
 
 Bevel gears enables transmitting mechanical power between aligned but angled shafts. The module provided by the library is similar to the spur gear module, but includes a height parameter `h`, and a `theta` parameter which denotes the angle between the gear teeth and the vertical axis in degrees.
@@ -43,6 +45,8 @@ conical_gear(d / 2, m, h, theta);
 ```
 
 ![Example bevel gear with dp = 8 and z = 20 (m = 0.4), h = 2 and theta = 30](images/bevel_gear.png)
+
+More information available in [src/bevel_gear.scad](src/bevel_gear.scad)
 
 ## Licensing
 
