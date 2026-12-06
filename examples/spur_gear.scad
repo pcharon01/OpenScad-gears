@@ -1,4 +1,4 @@
-use <../src/gears.scad>
+use <../src/spur_gear.scad>
 
 $fn = 64;
 
