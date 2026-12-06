@@ -53,3 +53,16 @@ More information available in [src/bevel_gear.scad](src/bevel_gear.scad)
 This project is licensed under the 
 [0-clause BSD licence](https://opensource.org/license/0bsd). See
 [LICENCE.md](./LICENCE.md).
+
+## Acknowledgements
+
+Several information sources have been used for the elaboration of this project:
+
+ * Articles available at [KHK Stock Gears](https://khkgears.net/new/gear_knowledge/), in particular the [Basic Gear Terminology and Calculation](https://khkgears.net/new/gear_knowledge/abcs_of_gears-b/basic_gear_terminology_calculation.html) article
+ * Several articles from Wikipedia, including ["Gear"](https://en.wikipedia.org/wiki/Gear) and ["Spur Gear"](https://en.wikipedia.org/wiki/Spur_gear)
+ * CED Engineering course ["Basic Gear Fundamentals"](https://www.cedengineering.com/courses/basic-gear-fundamentals) (PDF [here](https://www.cedengineering.com/userfiles/Basic%20Gear%20Fundamentals%20R1.pdf))
+ * GitHub repository ["pd-gears"](https://github.com/sadr0b0t/pd-gears) from [sadr0b0t](https://github.com/sadr0b0t)
+ * GitHub repository ["MCAD/involute_gears.scad"](https://github.com/openscad/MCAD/blob/master/involute_gears.scad), extract from ["MCAD"](https://github.com/openscad/MCAD/tree/master) by [openscad](https://github.com/openscad)
+ * GitHub gist ["involute_gear_2d.scad"](https://gist.github.com/triffid/fd57832765fb67485599) by [triffid](https://gist.github.com/triffid)
+
+While I dislike AI, I have to admit I sporadically asked questions to LLMs. They provided no useful information though.
