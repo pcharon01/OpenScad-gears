@@ -9,7 +9,7 @@ function involute_y(t) = sin(t) - radians(t) * cos(t);
  *
  * Creates a simple, straight spur gear.
  *
- * \param dp Pitch diameter
+ * \param rp Pitch radius
  * \param m Gear module
  * \param pa Pressure angle in degrees (default 20)
  * \param a Addendum, -1 is auto (default -1)
