@@ -1,7 +1,7 @@
 use <../src/bevel_gear.scad>
 
 h = 2;
-theta = 45;
+theta = 30;
 
 d = 8;
 z = 20;
