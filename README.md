@@ -48,6 +48,24 @@ conical_gear(d / 2, m, h, theta);
 
 More information available in [src/bevel_gear.scad](src/bevel_gear.scad)
 
+## Helical gear
+
+Helical gears allows transmitting higher loads and quieter operation than simple spur gears; however, they create laterak thrust.The provided module is similar to the spur gear module, but adds two parameters: the gear height `h`, the helix angle `ha`, and a `slices` parameter which is passed as is to the `linear_extrude` function.
+
+Module signature: `module helical_gear(rp, m, h, ha, pa=20, a=-1, d=-1, slices=-1)`
+
+Example usage:
+
+```
+z = 15;
+d = 15;
+m = d / z;
+
+helical_gear(d / 2, m, 5, 15, slices=100);
+```
+
+![Example helical gear with dp = 15 and z = 15 (m = 1), h = 5 and ha = 15](images/helical_gear.png)
+
 ## Licensing
 
 This project is licensed under the 
