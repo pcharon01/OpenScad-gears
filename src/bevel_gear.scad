@@ -3,7 +3,8 @@ use <spur_gear.scad>
 /**
  * \brief Create a spur gear
  *
- * Creates a simple, straight spur gear.
+ * Creates a bevel gear by scaling the top layer of a linear linear
+ * extrusion.
  *
  * \param rp Pitch radius
  * \param m Gear module
