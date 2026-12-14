@@ -84,6 +84,30 @@ herringbone_gear(d / 2, m, 5, 10, slices=2);
 
 ![Example herringbone gear with dp = 15 and z = 15 (m = 1), h = 5 and ha = 10](images/herringbone_gear.png)
 
+## Rack
+
+"Rack" like in "rack and pinion". A rack turns a gear's rotation into a
+translation. The library provides a module to generate a rack given length, 
+pitch height and module values, and optional pressure angle, addendum and 
+dedendum values.
+
+The module automatically generates enough teeth to fill the rack length.
+
+Module signature: `module rack(l, hp, m, pa=20, a=-1, d=-1)`
+
+Example usage:
+
+```
+hp = 5;
+m = 1;
+l = 20;
+
+linear_extrude(5)
+  rack(l, hp, m, pa = pa);
+```
+
+![Example rack with l = 20, hp = 5 and m = 1](images/rack.png)
+
 ## Licensing
 
 This project is licensed under the 
