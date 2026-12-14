@@ -17,6 +17,8 @@ use <helical_gear.scad>
 module herringbone_gear(rp, m, h, ha, pa=20, a=-1, d=-1, slices=-1) {
   helical_gear(rp, m, h/2, ha, pa, a, d, slices);
 
-  translate([0, 0, h / 2]) rotate([0, 0, -ha])
+  twa = 360 / (2 * PI) * (h / 2) / rp * tan(ha);
+
+  translate([0, 0, h / 2]) rotate([0, 0, -twa])
     helical_gear(rp, m, h/2, -ha, pa, a, d, slices);
 }

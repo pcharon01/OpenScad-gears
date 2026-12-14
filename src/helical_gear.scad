@@ -1,5 +1,8 @@
 use <spur_gear.scad>
 
+function radians(d) = d * PI / 180;
+function degrees(r) = r * 180 / PI;
+
 /**
  * \brief Creates an helical gear
  *
@@ -15,6 +18,8 @@ use <spur_gear.scad>
  * \param slices Slices parameter for linear_extrude (default -1)
 */
 module helical_gear(rp, m, h, ha, pa=20, a=-1, d=-1, slices=-1) {
-  linear_extrude(h, twist=ha, slices=slices)
+  twa = 360 / (2 * PI) * h / rp * tan(ha);
+
+  linear_extrude(h, twist=twa, slices=slices)
     spur_gear(rp, m, pa, a, d);
 }
