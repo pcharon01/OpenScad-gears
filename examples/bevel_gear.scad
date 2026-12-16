@@ -7,4 +7,4 @@ d = 8;
 z = 20;
 m = d / z;
 
-conical_gear(d / 2, m, h, theta);
+bevel_gear(d / 2, m, h, theta);
