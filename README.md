@@ -3,6 +3,27 @@
 This started as an experiment to understand gear design and geometry,
 but it might be usable in actual projects.
 
+## Installation
+
+OpenSCAD offers the options to install libraries, so you can use them across all
+of your projects.
+
+If it has not been done already, you have to first enable the OpenSCAD library
+folder. To do so, in OpenSCAD, click File > Show library folders. On Linux, the
+default location is `$HOME/.local/share/OpenSCAD/libraries/`.
+
+To install this library, all you have to do is run the provided `install.sh` 
+script. It will copy all the project source files to the default library
+location. To change the install location, you can run
+
+```
+OPENSCAD_LIBRARY_PATH="[YOUR CHOSEN PATH]" ./install.sh 
+```
+
+To uninstall the library, you only have to run `install.sh uninstall`. If you
+have installed the files to a non-default location, you will have to specify
+your installation folder like you did at installation. 
+
 ## Spur gears
 
 Spur gears are the simplest type of gears, but are the base building block of almost all mechanical power transmission systems. The library provides a module to build involute spur gears, given a pitch radius, a module, and optional pressure angle, addendum and dedendum values.
