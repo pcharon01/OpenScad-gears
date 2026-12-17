@@ -1,5 +1,4 @@
 #!/bin/bash
-# OPENSCAD_LIBRARY_PATH="$HOME/.local/share/OpenSCAD/libraries/";
 
 if [[ -z "${OPENSCAD_LIBRARY_PATH}" ]]; then
     OPENSCAD_LIBRARY_PATH="$HOME/.local/share/OpenSCAD/libraries/";
